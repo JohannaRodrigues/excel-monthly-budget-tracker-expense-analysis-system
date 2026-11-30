@@ -46,7 +46,7 @@ w`XLOOKUP()` · `SUMIFS()` · `SUMIF()` · `FILTER()` · `UNIQUE()` · `SUBTOTAL
 
 ## Project Demo
 
-[View Project Screenshots (PDF)](Monthly_Budget_Tracker_Demo.pdf)
+https://drive.google.com/file/d/1QX1tQGmUwZaSW43Yez3LWX55y3h1hhDX/view?usp=sharing
 
 ## Getting Started
 
